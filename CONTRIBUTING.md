@@ -87,4 +87,4 @@ for another project, rename the crates, update authorship and license notices as
 the website's real `base_url`. The starter does not publish or deploy automatically.
 
 Unless explicitly stated otherwise, contributions are licensed under the same MIT OR Apache-2.0
-terms as the workspace. See [LICENSE](LICENSE).
+terms as the workspace. See [LICENSE-MIT](LICENSE-MIT) or [LICENSE-APACHE](LICENSE-APACHE).

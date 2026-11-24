@@ -10,4 +10,4 @@ assert_eq!({{lib_package_name | replace: "-", "_"}}::greeting("Alice"), format!(
 
 Run `cargo test -p {{lib_package_name}}`, `cargo run -p {{lib_package_name}} --example greeting`, and `cargo bench -p {{lib_package_name}}` from the workspace root.
 
-See [CONTRIBUTING.md](../../CONTRIBUTING.md) for the contributor workflow and [LICENSE](../../LICENSE) for terms.
+See [CONTRIBUTING.md](../../CONTRIBUTING.md) for the contributor workflow and [LICENSE-MIT](../../LICENSE-MIT) or [LICENSE-APACHE](../../LICENSE-APACHE) for terms.

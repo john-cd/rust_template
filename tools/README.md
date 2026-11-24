@@ -19,4 +19,4 @@ cargo tools website --serve
 root of the checkout that built this binary, inherit terminal input/output, and fail if the child
 command fails or cannot start. This development-only binary is not intended for global installation.
 
-See [CONTRIBUTING.md](../CONTRIBUTING.md) for required tools and [LICENSE](../LICENSE) for license terms.
+See [CONTRIBUTING.md](../CONTRIBUTING.md) for required tools and [LICENSE-MIT](../LICENSE-MIT) or [LICENSE-APACHE](../LICENSE-APACHE) for license terms.
