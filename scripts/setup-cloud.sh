@@ -37,7 +37,7 @@ set -euo pipefail
 
 # ---- Pins: keep in sync with .devcontainer/.env (that file wins when found) ----
 declare -A V=(
-  [RUSTFMT_VERSION]=nightly-2026-11-11
+  [RUSTFMT_VERSION]=nightly-2026-11-16
   [CARGO_BINSTALL_VERSION]=1.27.0
   [CARGO_MAKE_VERSION]=0.37.24
   [CARGO_NEXTEST_VERSION]=0.9.151

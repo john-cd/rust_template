@@ -2,6 +2,8 @@
 
 # Rust workspace starter
 
+Rust formatting uses the dated nightly in [rustfmt-toolchain.toml](rustfmt-toolchain.toml). A dated nightly keeps Rustfmt output consistent across developer machines and CI as the nightly channel moves. When bumping it, update the formatter defaults and run the repository's formatting check with the new toolchain.
+
 A Rust workspace starter with a sample library, a Clap-based binary, developer
 tools, shared Cargo policy, a Docker Compose devcontainer, cross-platform CI,
 and a Zola website.
