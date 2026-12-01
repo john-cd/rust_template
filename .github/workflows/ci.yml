@@ -138,7 +138,7 @@ jobs:
       # Install the tool versions consumed by the following checks. Prefer the existing prebuilt
       # installer path to recompiling development tools on every fresh runner.
       - name: Install prebuilt cargo-binstall
-        uses: cargo-bins/cargo-binstall@5885714d0a40a14b2535c6ffc051fd8e49aa9665 # v1.27.0
+        uses: cargo-bins/cargo-binstall@4d49f1d1ac88532b821c23d8f99c7ead3753d536 # v1.29.0
         with:
           version: ${{ env.CARGO_BINSTALL_VERSION }}
       # Install the tool versions consumed by the following checks. Prefer the existing prebuilt
@@ -206,7 +206,7 @@ jobs:
       # Install the tool versions consumed by the following checks. Prefer the existing prebuilt
       # installer path to recompiling development tools on every fresh runner.
       - name: Install prebuilt cargo-binstall
-        uses: cargo-bins/cargo-binstall@5885714d0a40a14b2535c6ffc051fd8e49aa9665 # v1.27.0
+        uses: cargo-bins/cargo-binstall@4d49f1d1ac88532b821c23d8f99c7ead3753d536 # v1.29.0
         with:
           version: ${{ env.CARGO_BINSTALL_VERSION }}
       # Install the tool versions consumed by the following checks. Prefer the existing prebuilt
