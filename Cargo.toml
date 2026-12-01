@@ -23,7 +23,7 @@ license = "MIT OR Apache-2.0"
 # Prevent publishing the starter packages until a project owner opts in.
 publish = false
 # Minimum supported compiler, checked separately by CI.
-rust-version = "1.98.1"
+rust-version = "1.100.1"
 
 # Centralize dependency versions while allowing each crate to select only what it uses.
 # Members inherit these declarations with `workspace = true`; they can still add local features.

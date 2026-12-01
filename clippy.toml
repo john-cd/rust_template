@@ -1,7 +1,7 @@
 # TODO Reviewed ??-??-2026.
 
 # Match the minimum supported Rust version declared in the workspace manifest.
-msrv = "1.98.1"
+msrv = "1.100.1"
 
 # Warn when a function's cognitive complexity exceeds this limit.
 cognitive-complexity-threshold = 25

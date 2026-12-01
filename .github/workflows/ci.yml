@@ -97,7 +97,7 @@ jobs:
         # Compile against the advertised MSRV without the main toolchain's sccache wrapper.
         env:
           RUSTC_WRAPPER: ""
-        run: rustup toolchain install 1.98.1 --profile minimal && cargo +1.98.1 check --workspace --all-targets --locked
+        run: rustup toolchain install 1.100.1 --profile minimal && cargo +1.100.1 check --workspace --all-targets --locked
         shell: bash
 
       - name: Install Rust formatter toolchain
@@ -241,7 +241,7 @@ jobs:
           metadata = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
           members = set(metadata["workspace_members"])
           minimums = {pkg["rust_version"] for pkg in metadata["packages"] if pkg["id"] in members}
-          if minimums != {"1.98.1"}:
+          if minimums != {"1.100.1"}:
               raise SystemExit(f"Unexpected Rust minimums: {minimums}")
           PY
             cargo metadata --format-version 1 --locked > /dev/null

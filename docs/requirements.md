@@ -83,7 +83,7 @@ list with values agreed for the adopting project.
 
 ## Constraints
 
-- The workspace uses Rust edition 2024 and declares Rust 1.98.1 as its minimum supported version.
+- The workspace uses Rust edition 2024 and declares Rust 1.100.1 as its minimum supported version.
   The normal development toolchain is pinned separately in `rust-toolchain.toml`.
 - The project is licensed under MIT OR Apache-2.0 and is not published by default.
 - The full local CI task requires the external tools listed in `CONTRIBUTING.md`.

@@ -81,7 +81,7 @@ For local development,
    install the MSVC C++ build tools if `rustup` prompts for them.
 
 2. The checked-in toolchain files pin Rust {{rust_version}} for development and
-   `rustfmt` {{rustfmt_version}} for formatting; the declared MSRV is 1.98.1 and
+   `rustfmt` {{rustfmt_version}} for formatting; the declared MSRV is 1.100.1 and
    CI checks it separately.
 
 Install both Rust toolchains with the minimal profile and the required
