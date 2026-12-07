@@ -82,6 +82,8 @@ files; review the result before changing package names or source-folder paths.
 
 ## Validate before integrating or releasing
 
+The template baseline passed [Rust CI](https://github.com/john-cd/rust_template/actions/runs/46774547854) at `02c7b9f`. Run the relevant checks again after replacing the template defaults.
+
 Run the checks that cover the changes. The repository defines these `cargo make` tasks:
 
 ```sh
