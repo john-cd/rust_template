@@ -81,7 +81,6 @@ set_env CODE_TARGET_ROOT ${target_root}
 set_env CODE_BUILD_ROOT ${build_root}
 set_env CODE_SCCACHE_ROOT ${cache_root}
 set_env SCCACHE_DIR ${cache_root}
-set_env SCCACHE_CACHE_SIZE 45G
 set_env RUSTC_WRAPPER sccache
 set_env CARGO_BUILD_RUSTC_WRAPPER sccache
 set_env CARGO_INCREMENTAL 0
@@ -119,7 +118,6 @@ CARGO_TERM_QUIET = { value = "true", condition = { env_not_set = [
 CARGO_BUILD_RUSTC_WRAPPER = { value = "sccache", force = true }
 CARGO_INCREMENTAL = { value = "0", force = true }
 RUSTC_WRAPPER = { value = "sccache", force = true }
-SCCACHE_CACHE_SIZE = { value = "45G", force = true }
 RUSTFMT_TOOLCHAIN = { value = "nightly-2026-12-16", condition = { env_not_set = [
   "RUSTFMT_TOOLCHAIN",
 ] } }
