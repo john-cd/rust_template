@@ -81,8 +81,16 @@ set_env CODE_TARGET_ROOT ${target_root}
 set_env CODE_BUILD_ROOT ${build_root}
 set_env CODE_SCCACHE_ROOT ${cache_root}
 set_env SCCACHE_DIR ${cache_root}
-set_env RUSTC_WRAPPER sccache
-set_env CARGO_BUILD_RUSTC_WRAPPER sccache
+wrapper = get_env RUSTC_WRAPPER
+empty = is_empty ${wrapper}
+if ${empty}
+    set_env RUSTC_WRAPPER sccache
+end
+build_wrapper = get_env CARGO_BUILD_RUSTC_WRAPPER
+empty = is_empty ${build_wrapper}
+if ${empty}
+    set_env CARGO_BUILD_RUSTC_WRAPPER sccache
+end
 set_env CARGO_INCREMENTAL 0
 
 listing = exec git -C ${main_repo} -c core.fsmonitor=false worktree list --porcelain
@@ -110,14 +118,18 @@ set_env SCCACHE_BASEDIRS ${bases}
 # Environment and Cargo Make defaults
 # =============================================================================
 
-# Cargo Make forces shared sccache settings; the formatter toolchain remains overridable.
+# Cargo Make defaults to shared sccache settings while preserving host overrides.
 [env]
 CARGO_TERM_QUIET = { value = "true", condition = { env_not_set = [
   "CARGO_TERM_QUIET",
 ] } }
-CARGO_BUILD_RUSTC_WRAPPER = { value = "sccache", force = true }
+CARGO_BUILD_RUSTC_WRAPPER = { value = "sccache", condition = { env_not_set = [
+  "CARGO_BUILD_RUSTC_WRAPPER",
+] } }
 CARGO_INCREMENTAL = { value = "0", force = true }
-RUSTC_WRAPPER = { value = "sccache", force = true }
+RUSTC_WRAPPER = { value = "sccache", condition = { env_not_set = [
+  "RUSTC_WRAPPER",
+] } }
 RUSTFMT_TOOLCHAIN = { value = "nightly-2026-12-27", condition = { env_not_set = [
   "RUSTFMT_TOOLCHAIN",
 ] } }

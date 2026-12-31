@@ -10,7 +10,9 @@
 [build]
 # Cargo Make supplies absolute per-worktree paths from CODE_TARGET_ROOT and CODE_BUILD_ROOT;
 # direct Cargo uses checkout-local target/build links created by `cargo make setup-build`.
-# The repository task runner or CI can enable sccache after provisioning it.
+# Default to sccache across platforms. On Windows, direct Cargo uses the host
+# RUSTC_WRAPPER dispatcher (e.g. C:\Tools\cargo-rustc-wrapper.exe) for 30k-argv fallback.
+rustc-wrapper = "sccache"
 target-dir = "target"
 build-dir = "build"
 incremental = false
